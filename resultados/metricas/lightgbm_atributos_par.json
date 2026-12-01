@@ -1,0 +1,23 @@
+{
+  "tecnica": "lightgbm_atributos_par",
+  "classe_codigo": "LGBMClassifier",
+  "acuracia_treino": 0.5358910891089109,
+  "acuracia_validacao": 0.5115511551155115,
+  "acuracia_cv_media": 0.5049522817054173,
+  "acuracia_cv_dp": 0.012495928292171433,
+  "tempo_treino_s": 81.77981734275818,
+  "hardware": "CPU local",
+  "semente": 42,
+  "hiperparametros": {
+    "subsample": 0.7,
+    "reg_lambda": 1,
+    "num_leaves": 7,
+    "n_estimators": 200,
+    "min_child_samples": 10,
+    "learning_rate": 0.03,
+    "colsample_bytree": 0.7
+  },
+  "kaggle_publico": null,
+  "kaggle_privado": null,
+  "data_submissao": null
+}
