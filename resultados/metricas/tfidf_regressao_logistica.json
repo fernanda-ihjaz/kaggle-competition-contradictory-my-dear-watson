@@ -1,0 +1,19 @@
+{
+  "tecnica": "tfidf_regressao_logistica",
+  "classe_codigo": "LogisticRegression",
+  "acuracia_treino": 0.7071988448844885,
+  "acuracia_validacao": 0.37912541254125415,
+  "acuracia_cv_media": 0.38727386313489254,
+  "acuracia_cv_dp": 0.005140522334391589,
+  "tempo_treino_s": 206.00590801239014,
+  "hardware": "CPU local",
+  "semente": 42,
+  "hiperparametros": {
+    "clf__C": 0.1,
+    "tfidf__hipotese__max_features": 20000,
+    "tfidf__premissa__max_features": 100000
+  },
+  "kaggle_publico": null,
+  "kaggle_privado": null,
+  "data_submissao": null
+}
