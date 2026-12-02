@@ -17,7 +17,7 @@
     "learning_rate": 0.03,
     "colsample_bytree": 0.7
   },
-  "kaggle_publico": null,
+  "kaggle_publico": 0.50356,
   "kaggle_privado": null,
-  "data_submissao": null
+  "data_submissao": "2026-12-02"
 }

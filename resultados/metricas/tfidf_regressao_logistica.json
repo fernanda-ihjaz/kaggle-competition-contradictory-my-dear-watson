@@ -13,7 +13,7 @@
     "tfidf__hipotese__max_features": 20000,
     "tfidf__premissa__max_features": 100000
   },
-  "kaggle_publico": null,
+  "kaggle_publico": 0.38845,
   "kaggle_privado": null,
-  "data_submissao": null
+  "data_submissao": "2026-12-02"
 }

@@ -11,6 +11,7 @@
   "hiperparametros": {
     "strategy": "most_frequent"
   },
-  "kaggle_publico": null,
-  "data_submissao": null
+  "kaggle_publico": 0.34706,
+  "data_submissao": "2026-12-02",
+  "kaggle_privado": null
 }

@@ -16,9 +16,9 @@
     "epocas_max": 4,
     "melhor_epoca": 4
   },
-  "kaggle_publico": null,
+  "kaggle_publico": 0.69393,
   "kaggle_privado": null,
-  "data_submissao": null,
+  "data_submissao": "2026-12-02",
   "historico": [
     {
       "epoca": 1,
