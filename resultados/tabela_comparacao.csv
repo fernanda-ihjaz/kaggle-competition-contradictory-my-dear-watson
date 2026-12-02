@@ -1,0 +1,5 @@
+tecnica,classe_codigo,acuracia_treino,acuracia_cv_media,acuracia_validacao,gap_treino_val,kaggle_publico,kaggle_privado,tempo_treino_s,hardware,data_submissao
+baseline_classe_majoritaria,DummyClassifier,0.34447194719471946,,0.3448844884488449,-0.0004125412541254314,,,0.0007715225219726562,CPU local,
+tfidf_regressao_logistica,LogisticRegression,0.7071988448844885,0.38727386313489254,0.37912541254125415,0.32807343234323433,,,183.17496013641357,CPU local,
+lightgbm_atributos_par,LGBMClassifier,0.5358910891089109,0.5049522817054173,0.5115511551155115,0.0243399339933994,,,59.09274768829346,CPU local,
+xlmr_base,XLMRobertaForSequenceClassification,0.8137749255099702,,0.6848184818481848,0.12895644366178538,,,578.514815568924,Tesla T4,

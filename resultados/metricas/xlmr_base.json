@@ -1,0 +1,60 @@
+{
+  "tecnica": "xlmr_base",
+  "classe_codigo": "XLMRobertaForSequenceClassification",
+  "acuracia_treino": 0.8137749255099702,
+  "acuracia_validacao": 0.6848184818481848,
+  "acuracia_cv_media": null,
+  "acuracia_cv_dp": null,
+  "tempo_treino_s": 578.514815568924,
+  "hardware": "Tesla T4",
+  "semente": 42,
+  "hiperparametros": {
+    "modelo": "xlm-roberta-base",
+    "max_length": 128,
+    "batch": 16,
+    "lr": 1e-05,
+    "epocas_max": 4,
+    "melhor_epoca": 4
+  },
+  "kaggle_publico": null,
+  "kaggle_privado": null,
+  "data_submissao": null,
+  "historico": [
+    {
+      "epoca": 1,
+      "perda_treino": 0.9715517695661042,
+      "perda_val_interna": 0.978377949577017,
+      "perda_validacao": 0.9973775032329875,
+      "acc_treino": 0.5509970203988082,
+      "acc_val_interna": 0.5309278350515464,
+      "acc_validacao": 0.5181518151815182
+    },
+    {
+      "epoca": 2,
+      "perda_treino": 0.6785803617836548,
+      "perda_val_interna": 0.738180195670767,
+      "perda_validacao": 0.796257220872558,
+      "acc_treino": 0.7303460921384368,
+      "acc_val_interna": 0.6752577319587629,
+      "acc_validacao": 0.6476897689768977
+    },
+    {
+      "epoca": 3,
+      "perda_treino": 0.5311179361006221,
+      "perda_val_interna": 0.6858616779145507,
+      "perda_validacao": 0.7528834329186493,
+      "acc_treino": 0.7985331194132478,
+      "acc_val_interna": 0.709278350515464,
+      "acc_validacao": 0.6844059405940595
+    },
+    {
+      "epoca": 4,
+      "perda_treino": 0.4886344596384972,
+      "perda_val_interna": 0.7099069495791013,
+      "perda_validacao": 0.7797887189553516,
+      "acc_treino": 0.8137749255099702,
+      "acc_val_interna": 0.711340206185567,
+      "acc_validacao": 0.6848184818481848
+    }
+  ]
+}

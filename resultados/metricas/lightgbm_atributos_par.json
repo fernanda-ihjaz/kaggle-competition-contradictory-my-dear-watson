@@ -5,7 +5,7 @@
   "acuracia_validacao": 0.5115511551155115,
   "acuracia_cv_media": 0.5049522817054173,
   "acuracia_cv_dp": 0.012495928292171433,
-  "tempo_treino_s": 81.77981734275818,
+  "tempo_treino_s": 59.09274768829346,
   "hardware": "CPU local",
   "semente": 42,
   "hiperparametros": {
